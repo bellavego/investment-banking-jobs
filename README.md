@@ -1,6 +1,6 @@
 # Investment Banking Jobs
 
-**529 open roles at 75 employers** · updated December 22, 2026
+**529 open roles at 75 employers** · updated December 23, 2026
 
 Investment banking analyst, associate and VP roles at bulge brackets, elite boutiques and middle-market banks, read daily from each bank's own careers site.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** BMO Capital Markets (32), Houlihan Lokey (30), Citigroup (27), Piper Sandler (24), Goldman Sachs (23), Stifel (21), JPMorgan Chase (20), Guggenheim Securities (20)
 
-**60 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs).
+**59 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs).
 
 **[Summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs)**: every bank and fund with a summer 2028 role on our board, with closing dates, pay and cities in one table.
 
@@ -100,7 +100,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Corporate Banking Associate - Capital Optimization & Returns | CHARLOTTE | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | *Members only* | Associate, Investment Banking - Fund Solutions | CHARLOTTE | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | *Members only* | US Capital Markets | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
-| *Members only* | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
+| [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) | Investment Banking Associate - Supply Chain & Commercial Services (SCCS) | Charlotte +more | 1+ yr | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/william-blair-investment-banking-associate-supply-chain-commercial-services-sccs-3a582c7?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) | 2028 Summer Analyst - Private Capital Solutions | New York | 2028 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-private-capital-solutions-36fa403?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) | 2028 Summer Analyst - Strategic Advisory (New York) | New York | 2028 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-strategic-advisory-new-york-81ea6a2?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
