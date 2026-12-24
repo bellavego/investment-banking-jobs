@@ -42,7 +42,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
 | *Members only* | Investment Banking Healthcare Life Sciences Associate | New York | 3+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
-| *Members only* | 2027 KBCM Investment Banking Summer Analyst - Charlotte, NC | Charlotte | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
+| *Members only* | 2027 Investment Banking Summer Analyst - Charlotte, NC | Charlotte | 2027 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/investment-banking&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | *Members only* | Investment Banking Associate | Farmington Hills | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | *Members only* | Commercial Banker-Mid Corporate Banking-Vice President | Chicago | 5+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
 | *Members only* | Market Executive- Mid-Corporate Banking- Executive Director | Salt Lake City | 8+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs) |
