@@ -2,11 +2,9 @@
 
 Investment banking analyst, associate and VP roles at bulge brackets, elite boutiques and middle-market banks, read daily from each bank's own careers site.
 
-**505 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-search).
+**505 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (48)](#first-jobs-0-2-years-48) · [Internships and summer programs (250)](#internships-and-summer-programs-250) · [2-5 years (159)](#2-5-years-159) · [6+ years and senior titles (48)](#6-years-and-senior-titles-48) · [New in the last 3 days (11)](#new-in-the-last-3-days-11)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-account). 11 on this list are that new today: [see the titles](#new-in-the-last-3-days-11).
 
 **Closing in the next 7 days (46 jobs)**
 
@@ -22,6 +20,8 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (48
 - **Jan 3** · [Middle Market M&A Internship - Seattle, WA (Summer 2028)](https://www.bellavego.com/jobs/bmo-capital-markets-middle-market-m-a-internship-seattle-wa-summer-2028-734a746?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-closing) · BMO Capital Markets · Seattle, WA · [15 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
 
+Jump to: [First jobs, 0-2 years (48)](#first-jobs-0-2-years-48) · [Internships and summer programs (250)](#internships-and-summer-programs-250) · [2-5 years (159)](#2-5-years-159) · [6+ years and senior titles (48)](#6-years-and-senior-titles-48) · [New in the last 3 days (11)](#new-in-the-last-3-days-11)
+
 **Newest free jobs**
 
 - [2028 Global Investment Banking Sophomore Analyst Program - Latin America…](https://www.bellavego.com/jobs/jpmorgan-chase-2028-global-investment-banking-sophomore-analyst-program-latin-america-fdd7f1f?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-free) · JPMorgan Chase · New York, NY · posted Dec 28
@@ -30,15 +30,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (48
 - [Investment Banking Associate - Biotechnology](https://www.bellavego.com/jobs/william-blair-investment-banking-associate-biotechnology-42b8f22?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-free) · William Blair · Chicago, IL +1 · posted Dec 24
 - [Corporate Banking Analyst - TMT](https://www.bellavego.com/jobs/fifth-third-corporate-banking-analyst-tmt-48756b7?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-free) · Fifth Third · Atlanta, GA +1 · posted Dec 23
 
-**A free account opens 11 newer jobs now** (first jobs, 0-2 years: 3; internships and summer programs: 2; 2-5 years: 5; 6+ years and senior titles: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/investment-banking?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.top-new) or [the titles below](#new-in-the-last-3-days-11). Sign in with Google, no card.
-
 **Closest lists:** [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships)
 
 **544 open postings from 89 employers on our board** (516 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** BMO Capital Markets (32), Houlihan Lokey (28), Piper Sandler (23), Citigroup (22), JPMorgan Chase (20), Goldman Sachs (19). 331 postings state pay and 65 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -526,4 +524,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/investment-banking-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/investment-banking-jobs/issues/new).
