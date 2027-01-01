@@ -506,7 +506,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 **Employers with the most open roles:** BMO Capital Markets (32), Houlihan Lokey (29), Citigroup (24), Piper Sandler (23), JPMorgan Chase (20), PJT Partners (20). 375 postings state pay and 50 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/investment-banking-jobs/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -518,7 +518,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 - [Summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.tracker): banks and funds with a summer 2028 role on our board, with closing dates, pay and cities.
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.trial) with a Google account, no card.
