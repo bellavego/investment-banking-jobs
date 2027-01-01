@@ -30,12 +30,6 @@ Jump to: [First jobs, 0-2 years (48)](#first-jobs-0-2-years-48) · [Internships 
 
 **Closest lists:** [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships)
 
-**544 open postings from 89 employers on our board** (516 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** BMO Capital Markets (32), Houlihan Lokey (28), Piper Sandler (23), Citigroup (22), JPMorgan Chase (20), Goldman Sachs (19). 331 postings state pay and 50 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -489,6 +483,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | IB Experienced Associate - Secondaries (NY) | New York, NY | 2+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b984814&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.locked-trial) |
 | IB Experienced Analyst - Secondaries (NY) | New York, NY | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=20a8790&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.locked-trial) |
 | Corporate Banking Banker, Vice President - Power | New York, NY | 6+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=38df442&utm_source=github&utm_medium=list&utm_campaign=investment-banking-jobs&utm_content=investment-banking-jobs.locked-trial) |
+
+## This list in numbers
+
+**544 open postings from 89 employers on our board** (516 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** BMO Capital Markets (32), Houlihan Lokey (28), Piper Sandler (23), Citigroup (22), JPMorgan Chase (20), Goldman Sachs (19). 331 postings state pay and 50 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/investment-banking-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
